@@ -1,5 +1,5 @@
 
-
+The Yoke is in development and will be documented here when finished and working.
 
 Screenshots:
 ![Screenshot 1](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Screenshot_1.jpg)
