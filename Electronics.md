@@ -9,3 +9,5 @@ The Potentiometers are to measure the positions and the Switches are for customs
 The HC4067 Multiplexer extend the input capacity of the Arduino Leonardo because of the less inputs.
 
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/Schematics.jpg)
+
+![Housing in Development](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/Housing.jpg)
