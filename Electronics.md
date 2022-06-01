@@ -1,3 +1,5 @@
+# This documentation is outdated and will be updated in the nex couple of days!
+
 The mail part is the Arduino Leonardo (not tested with other Arduinos) connected to three BT7960 Motor Drivers for the three 775 DC Motors.
 Two Motors are for the Yoke and one Motor for the Rudder Pedals (not implemented yet). 
 For DC Power I'm using a Micro ATX PC Power Unit.
