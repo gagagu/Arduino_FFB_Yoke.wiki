@@ -1,5 +1,8 @@
 
-The Yoke is in development and will be documented here when finished and working.
+The FFM Yoke consists of two parts.
+1. The CadetYoke 2.0 from [https://www.thingiverse.com/thing:4884092](Thingiverse)
+2. My FFM Yoke Project from Thingiverse
+
 
 Screenshots:
 ![Screenshot 1](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Screenshot_1.jpg)
