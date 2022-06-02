@@ -1,3 +1,5 @@
+Not complete atm.
+
 * 1 x Arduino Leonardo
 * 2 x BTS7960 43A Motor Driver Module 
 * 2 x 775 DC Motor 12V-36V 3500-900Rpm
