@@ -1,1 +1,7 @@
-Needs to be done
+* 1 x Arduino Leonardo
+* 2 x BTS7960 43A Motor Driver Module 
+* 2 x 775 DC Motor 12V-36V 3500-900Rpm
+* 1 x Power Supply 24V/10A
+* 2 x MGN12H Linear Guide 200mm
+* 2 x Ball-Bearing HK 2512 open/ HK2512 25x32x12
+
