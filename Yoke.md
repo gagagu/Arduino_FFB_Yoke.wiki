@@ -3,6 +3,7 @@ The FFM Yoke consists of two parts.
 1. The CadetYoke 2.0 from [https://www.thingiverse.com/thing:4884092](Thingiverse)
 2. My FFM Yoke Project from Thingiverse
 
+The Cadet Yoke uses a different Yoke Pipe diameters so i've designed an Adapter ring included in my project.
 
 Screenshots:
 ![Screenshot 1](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Screenshot_1.jpg)
