@@ -4,6 +4,7 @@ The FFM Yoke consists of two parts.
 2. My FFM Yoke Project from Thingiverse
 
 The Cadet Yoke uses a different Yoke Pipe diameters so i've designed an Adapter ring included in my project.
+There is no housing atm. and i've used a wood plate for the base.
 
 Screenshots:
 ![Screenshot 1](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Screenshot_1.jpg)
