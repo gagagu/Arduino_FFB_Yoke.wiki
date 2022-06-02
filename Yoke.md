@@ -1,7 +1,7 @@
 
 The FFM Yoke consists of two parts.
 1. The CadetYoke 2.0 from [https://www.thingiverse.com/thing:4884092](Thingiverse)
-2. My FFM Yoke Project from Thingiverse
+2. My FFM Yoke Project from [https://www.thingiverse.com/thing:5401069](Thingiverse)
 
 The Cadet Yoke uses a different Yoke Pipe diameters so i've designed an Adapter ring included in my project.
 There is no housing atm. and i've used a wood plate for the base.
