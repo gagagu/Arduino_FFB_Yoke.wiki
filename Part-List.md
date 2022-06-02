@@ -7,5 +7,6 @@ Not complete atm.
 * 1 x Power Supply 24V/10A
 * 2 x MGN12H Linear Guide 200mm
 * 2 x Ball-Bearing HK 2512 open/ HK2512 25x32x12
+* 1 x Plastic Pipe 25mm diameters (used from electronic installation tubes)
 
 Several Screws and Nuts, listed later
