@@ -1,7 +1,7 @@
 There are several open issues:
 
 # Hard run to end position
-Sometimes the Pich runs full up or down and holds its position usually when starting MSFS2020 standing with a Cessna 172 on the runway. When this happens the Motors can overheat. A solution can be to use end switches to switch off the motors on end position. Or on start the yoke runs slowly to all posiiton to detect the end positions and when later arrives the and the motor power will reduce. An another solution can be not to calculate the motor power (PWM) linear and using a curve instead. E.g. near to end, less power.
+Sometimes the Pich runs full up or down and holds its position usually when starting MSFS2020 standing with a Cessna 172 on the runway. **When this happens the Motors can overheat.** A solution can be to use end switches to switch off the motors on end position. Or on start the yoke runs slowly to all posiiton to detect the end positions and when later arrives the and the motor power will reduce. An another solution can be not to calculate the motor power (PWM) linear and using a curve instead. E.g. near to end, less power.
 
 # CadetYoke 2.0
 The arduino implementation hardware and software need to be done.
