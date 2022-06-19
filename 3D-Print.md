@@ -26,5 +26,6 @@ Support: as needed, mostly no
 * 1 x Yoke_Gear_150.stl
 * 2 x Yoke_Pipe_EndRing.stl
 * 1 x Yoke_Pipe_Ring.stl (distance ring between ball bearing and EndRing)
+* 2 x Pitch_Microswitch_Holder.stl
 
 
