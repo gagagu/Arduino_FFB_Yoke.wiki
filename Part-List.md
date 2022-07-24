@@ -9,4 +9,7 @@ Not complete atm.
 * 2 x Ball-Bearing HK 2512 open/ HK2512 25x32x12
 * 1 x Plastic Pipe 25mm diameters (used from electronic installation tubes)
 
+If you use the new motorgear holders:
+* 2 x Aeronaut Shaft Adapter Article No.:712455
+
 Several Screws and Nuts, listed later
