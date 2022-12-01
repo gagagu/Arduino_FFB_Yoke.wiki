@@ -1,6 +1,6 @@
 Not complete atm.
 
-* 1 x Arduino Leonardo
+* 1 x Arduino Micro
 * 2 x BTS7960 43A Motor Driver Module 
 * 2 x 775 DC Motor 12V-36V 3500-900Rpm
 * 2 x Precision Potentiometer 3590S-2-103L 10k ohm, 10 turn precision rotary wire potentiometer
