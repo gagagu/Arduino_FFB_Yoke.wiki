@@ -5,7 +5,6 @@ No issues atm.
 # ToDo
 
 Next steps are:
-* Remove LEDs an implement an lcd display for better adjustments
-* save the calibration values to the eeprom
-* create a new PCB 
+* Save calibration values to EEPROM
+* Implement an recenter Button?
 * wiki, videos, etc.
