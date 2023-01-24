@@ -2,6 +2,7 @@ Not complete atm.
 
 * 1 x Arduino Micro
 * 2 x BTS7960 43A Motor Driver Module [Amazon](https://www.amazon.de/gp/product/B09FLB44TV)
+* 2 x CD74HC4067 multiplexer (one implemented in Yoke) [Amazon](https://www.amazon.de/gp/product/B07VF14YNG)
 * 2 x 775 DC Motor 12V-36V 3500-900Rpm [Amazon](https://www.amazon.de/gp/product/B075D85KVV)
 * 8 x IR Sensors bougth by [Amazon](https://www.amazon.de/dp/B09TK2H9NY)
 * 1 x Power Supply 24V/10A [Amazon](https://www.amazon.de/gp/product/B09JKJGT4M)
