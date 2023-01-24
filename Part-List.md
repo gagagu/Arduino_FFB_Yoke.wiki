@@ -1,13 +1,13 @@
 Not complete atm.
 
 * 1 x Arduino Micro
-* 2 x BTS7960 43A Motor Driver Module 
-* 2 x 775 DC Motor 12V-36V 3500-900Rpm
+* 2 x BTS7960 43A Motor Driver Module [Amazon](https://www.amazon.de/gp/product/B09FLB44TV)
+* 2 x 775 DC Motor 12V-36V 3500-900Rpm [Amazon](https://www.amazon.de/gp/product/B075D85KVV)
 * 8 x IR Sensors bougth by [Amazon](https://www.amazon.de/dp/B09TK2H9NY)
-* 1 x Power Supply 24V/10A
-* 2 x MGN12H Linear Guide 200mm
-* 2 x Ball-Bearing HK 2512 open/ HK2512 25x32x12
+* 1 x Power Supply 24V/10A [Amazon](https://www.amazon.de/gp/product/B09JKJGT4M)
+* 2 x MGN12H Linear Guide 200mm [Amazon](https://www.amazon.de/gp/product/B093LKT3L9)
+* 2 x Ball-Bearing HK 2512 open/ HK2512 25x32x12 [Amazon](https://www.amazon.de/dp/product/B0828XDNJ3)
 * 1 x Plastic Pipe 25mm diameters (used from electronic installation tubes)
-* 2 x Aeronaut Shaft Adapter Article No.:712455
+* 2 x Aeronaut Shaft Adapter Article No.:712455 [Amazon](https://www.amazon.de/gp/product/B013GE06JG)
 
 Several Screws and Nuts, listed later
