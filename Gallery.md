@@ -1,4 +1,4 @@
-Here are some Photos and Videos from development.
+Here are some Photos and Videos from development (old version).
 ### Pictures
 ![Screenshot 7](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Screenshot_7.jpg)
 
