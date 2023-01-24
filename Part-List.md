@@ -11,4 +11,4 @@ Not complete atm.
 * 1 x Plastic Pipe 25mm diameters (used from electronic installation tubes)
 * 2 x Aeronaut Shaft Adapter Article No.:712455 [Amazon](https://www.amazon.de/gp/product/B013GE06JG)
 
-Several Screws and Nuts, listed later
+Several Screws, Nuts, buttons listed later
