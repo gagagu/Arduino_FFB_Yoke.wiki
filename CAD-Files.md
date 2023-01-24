@@ -1,7 +1,9 @@
 
 The FFM Yoke consists of two parts. All STL files for printing can be found here:
 1. The CadetYoke 2.0 from [Thingiverse](https://www.thingiverse.com/thing:4884092)
-2. My FFB Yoke Project from [Thingiverse](https://www.thingiverse.com/thing:5401069)
+2. My FFB Yoke Project from 
+[Thingiverse v1.1](https://www.thingiverse.com/thing:5401069)
+[Thingiverse v1.2](https://www.thingiverse.com/thing:5809789)
 
 The Cadet Yoke uses a different Yoke Pipe diameters so i've designed an Adapter ring included in my project.
 There is no housing atm. and i've used a wood plate for the base.
