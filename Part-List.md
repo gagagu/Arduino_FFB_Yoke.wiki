@@ -5,6 +5,7 @@ Not complete atm.
 * 2 x CD74HC4067 multiplexer (one implemented in Yoke) [Amazon](https://www.amazon.de/gp/product/B07VF14YNG)
 * 2 x 775 DC Motor 12V-36V 3500-900Rpm [Amazon](https://www.amazon.de/gp/product/B075D85KVV)
 * 8 x IR Sensors bougth by [Amazon](https://www.amazon.de/dp/B09TK2H9NY)
+* 1 x LCD Display HD44780 2004 4x20 [Amazon](https://www.amazon.de/gp/product/B0822PP3WM)
 * 1 x Power Supply 24V/10A [Amazon](https://www.amazon.de/gp/product/B09JKJGT4M)
 * 2 x MGN12H Linear Guide 200mm [Amazon](https://www.amazon.de/gp/product/B093LKT3L9)
 * 2 x Ball-Bearing HK 2512 open/ HK2512 25x32x12 [Amazon](https://www.amazon.de/dp/product/B0828XDNJ3)
