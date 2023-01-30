@@ -37,4 +37,4 @@ On the first image the Force curve has a maximum of 65535 (as normal). Every tim
 
 The second image is shown a force curve under the maximum of 10000 by setting the Max_Force Potentiometer value to 10000. The PWM value will follow the force value.
 
-#In one sentence: The MAX_Force Potentiometer sets the force limit when the motor will run in full speed.
+# In one sentence: The MAX_Force Potentiometer sets the force limit when the motor will run in full speed.
