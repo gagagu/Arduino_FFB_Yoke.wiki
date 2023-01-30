@@ -2,7 +2,7 @@
 # Power
 **Im using a separate AC power switch to enable the AC power when motor movement is needed. This will make sure that the System will do unwanted movement while making some adjustments!**
 
-# Unwanted movement of the Yoke can result in injuries and damage! I'm not responsible for that!
+**Unwanted movement of the Yoke can result in injuries and damage! I'm not responsible for that!**
 
 # Count and middle
 The system ist design to count the row and roll axis movement from one side to the other. But the system has to know where the zero point is.
