@@ -22,6 +22,7 @@ The Motor-Drivers BTS7960 will controlled by a pulsed with modulated signal whic
 
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/Normal_PWM.png)
 
-Both together:
+Both together. The maximum Force value from system (65535) will result in maximum PWM value to the Motordrivers (maximum movement, 255). A Force value 0 will result in 0 PWM value (no movement).
 
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/Normal_PWM_Force.png)
+
