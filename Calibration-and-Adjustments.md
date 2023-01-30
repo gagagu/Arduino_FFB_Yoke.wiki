@@ -6,3 +6,8 @@ On startup (plug in) the counters are zero but when the yoke axis are not in the
 
 To start the calibration routine just press the calibration button (or Menu-Enter Button). 
 The LCD Display  will shown a message to bring all axes to the middle position and push the same button again.
+
+At next we will measure the maximum count value in every direction. With this we will tell the windows system which is the end of the axis. This will result in better Joystick behavior later. 
+Move every axis to its end position, the system will measure the value and write is to the lcd display. After measure all directions the system will end the calibration routine automatically.
+
+
