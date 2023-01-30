@@ -78,7 +78,7 @@ On the image you can see the pwm curve will follow the force curve but will neve
 # Pay attention
 If the PWM_Min value is raised too high so that the axis will move than it could result in an wobble movement of the axis.
 
-# how to start
+# How to start
 1. set all values to the folowing
 * Force_Max = 65535
 * PWM_MAX = 100
