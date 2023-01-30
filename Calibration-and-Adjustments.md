@@ -1,4 +1,8 @@
 * only for Version 1.2 (not v1.1)
+# Power
+**Im using a separate AC power switch to enable the AC power when motor movement is needed. This will make sure that the System will do unwanted movement while making some adjustments!**
+
+# Unwanted movement of the Yoke can result in injuries and damage!
 
 # Count and middle
 The system ist design to count the row and roll axis movement from one side to the other. But the system has to know where the zero point is.
@@ -64,3 +68,13 @@ On the image you can see the pwm curve will follow the force curve but will neve
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/MAX_PWM_150_1.png)
 
 ## PWM_min
+On my further tests with the settings described above i had the problem that you won't feel lower forces. All forces under a certain PWM value (nearly 40-50) are not be felt on the yoke. That means you have a kind of hole in the "feel curve". To solve this i have to add a third Potentiometer PWM_Min which raises the PWM zero point.
+Normally on zero force the Motor will get als a zero PWM value. But on a force of as an example of 500 or 1000 you will get a pwm value of 3 or 4. As i wrote above all values under nealy 50 are not be felt. If the zero PWM point will raise to 50 (for example) the Motors will get a PWM value above 50 if the force is above 0. This will make shure that the force change and beginning will feel directly on the yoke.
+
+On the image you can see the pwm curve will follow the force curve but will never above 150 PWM and never unter 50 PWM.
+
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/MIN_PWM_50_1.png)
+
+# Pay attention
+If the PWM_Min value is raised too high so that the axis will move than it could result in an wobble movement of the axis.
+
