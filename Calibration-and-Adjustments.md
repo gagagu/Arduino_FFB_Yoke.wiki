@@ -59,6 +59,8 @@ If we reduce the MAX_PWM value to 150 (as exapmle) than
 
 Force 1000 = PWM 150 (max)
 
+On the image you can see the pwm curve will follow the force curve but will never above 150 PWM.
+
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/MAX_PWM_150_1.png)
 
-
+## PWM_min
