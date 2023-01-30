@@ -12,3 +12,7 @@ Move every axis to its end position, the system will measure the value and write
 
 
 # Force_max, PWM_max, PWM_min..... what?
+okay, this part isn't easy to explain but i will do my best :-)
+
+The windows system will calculate the forces and give it back to you as a value between 0 - 65535 (16 bit). 
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/Normal_Force.png)
