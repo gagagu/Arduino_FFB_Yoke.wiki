@@ -12,7 +12,7 @@ Move every axis to its end position, the system will measure the value and write
 
 
 # Force_max, PWM_max, PWM_min..... what?
-
+As described above the Motors are 
 ## Force_max
 okay, this part isn't easy to explain but i will do my best :-)
 
