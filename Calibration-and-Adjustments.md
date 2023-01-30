@@ -11,3 +11,4 @@ At next we will measure the maximum count value in every direction. With this we
 Move every axis to its end position, the system will measure the value and write is to the lcd display. After measure all directions the system will end the calibration routine automatically.
 
 
+# Force_max, PWM_max, PWM_min..... what?
