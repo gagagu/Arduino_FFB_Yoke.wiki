@@ -42,3 +42,23 @@ The second image is shown a force curve under the maximum of 10000 by setting th
 **In one sentence:** The MAX_Force Potentiometer sets the force limit when the motor will run in full speed.
 
 ## PWM_max
+As described above the Motor Drivers will controlled by a PWM value between 0...255, will mean on 255 the Motor will run in full speed and a 0 value wil stop the Motor.
+
+But, I've found out that full speed is really too much for the system and will eventually damage the gears on hard movements. A value between 140-160 seems to be a good value for the maxmimum speed (max force).
+
+I've implemented a Potentiometer to reduce the maxmimum PWM speed the Motor will get on maxmimum Force.
+Normally:
+
+Force 65535 = PWM 255 (max)
+
+With the MAX_Force Potentiometer we have reduced the maximum Force value received from the windows system to 10000. This means
+
+Force 10000 = PWM 255  (max)
+
+If we reduce the MAX_PWM value to 150 (as exapmle) than
+
+Force 1000 = PWM 150 (max)
+
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/MAX_PWM_150_1.png)
+
+
