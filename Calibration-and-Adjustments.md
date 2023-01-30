@@ -11,7 +11,7 @@ At next we will measure the maximum count value in every direction. With this we
 Move every axis to its end position, the system will measure the value and write is to the lcd display. After measure all directions the system will end the calibration routine automatically.
 
 
-# Force_max, PWM_max, PWM_min..... what?
+## Force_max, PWM_max, PWM_min..... what?
 okay, this part isn't easy to explain but i will do my best :-)
 
 The windows system will calculate the forces and give it back to you as a value between 0 - 65535 (16 bit). On the Image you see an made-up force furve given from the system.
