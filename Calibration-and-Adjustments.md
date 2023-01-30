@@ -14,5 +14,14 @@ Move every axis to its end position, the system will measure the value and write
 # Force_max, PWM_max, PWM_min..... what?
 okay, this part isn't easy to explain but i will do my best :-)
 
-The windows system will calculate the forces and give it back to you as a value between 0 - 65535 (16 bit). 
+The windows system will calculate the forces and give it back to you as a value between 0 - 65535 (16 bit). On the Image you see an made-up force furve given from the system.
+
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/Normal_Force.png)
+
+The Motor-Drivers BTS7960 will controlled by a pulsed with modulated signal which can controlled by a value between 0 - 255, this means "0" no movement and "255" maximum movement. The image is showing a made up sin curve send to the motors corresponding to the Force curve above.
+
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/Normal_PWM.png)
+
+Both together:
+
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/Normal_PWM_Force.png)
