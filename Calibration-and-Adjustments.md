@@ -26,3 +26,15 @@ Both together. The maximum Force value from system (65535) will result in maximu
 
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/Normal_PWM_Force.png)
 
+Now let's talk about reality....
+I've found out that XPForce will never give me the maximum value (65535) which is possible. The maximum value I've measured was nearly 15000. Surely it will be adjustable but i left the XPForce setting in default. If 65535 Force = 255 PWM than 15000 Force will be nearly 58 PWM. This will mean you will never feel anythig!
+To prevent this I've added a Potentiometer to lower the maximum foce value on maximum PWM Value. If you lower the value to 15000 than the system will send the PWM value 255 to the Motodrivers when 15000 is reached, not on 65535.
+
+See the both following images. The "Max Force" Value is lowered to 10000, this means on 10000 force and above the motors will set to max speed (255 PWM).
+On the first image the Force curve has a maximum of 65535 (as normal). Every time the force value will reach 10000 and above the PWM Value will set to 255, below it will corresponding calculated.
+
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Forces/MAX_FORCE_10000_1.png)
+
+The second image is shown a force curve under the maximum of 10000 by setting the Max_Force Potentiometer value to 10000. The PWM value will follow the force value.
+
+#In one sentence: The MAX_Force Potentiometer sets the force limit when the motor will run in full speed.
