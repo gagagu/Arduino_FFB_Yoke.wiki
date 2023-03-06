@@ -5,7 +5,7 @@ Welcome to my Force Feedback Yoke Project!
 The FFB Yoke consists of three parts.
 
 1) Electronic Parts
-2) 3d printed FFB Yoke on Thingiverse [here](https://www.thingiverse.com/thing:5809789)
+2) 3d printed FFB Yoke on Thingiverse [here](https://www.thingiverse.com/thing:5894395)
 3) The Yoke model itself is used from an existing Thingiverse project [here](https://www.thingiverse.com/thing:4884092)
 
 
