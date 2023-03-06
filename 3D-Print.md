@@ -9,23 +9,25 @@ Support: as needed, mostly no
 **Resolution: 0.1**
 **Infill: 80%**
 
-* 2 x Bearingblock_bottom.stl
-* 2 x Bearingblock_top.stl
-* 4 x LinearGuide_EndStop.stl
-* 1 x LinearGuide_Plate.stl
+* 1 x Bearingblock_Back_Bottom.stl
+* 1 x Bearingblock_Back_Top.stl
+* 1 x Bearingblock_Front_Bottom.stl
+* 1 x Bearingblock_Front_Top.stl
+* 1 x IR_Sensor_Pitch_Encoder.stl
+* 2 x Motor_775_Gear.stl
+* 1 x Pitch_Gear.stl
+* 1 x Yoke_Gear_150.stl
+* 1 x Yoke_Pipe_Encoder.stl
 
 **Resolution: 0.2**
 **Infill: 60%**
 
-* 1 x CadetYoke_Adapter_25mm.stl
-* 2 x Motor_775_Gear.stl
+* 4 x LinearGuide_EndStop.stl
+* 1 x LinearGuide_Plate.stl
 * 2 x Motor_775_Holder.stl
-* 1 x Pitch_Gear.stl
-* 2 x Poti_Gear.stl
-* 2 x Poti_Holder.stl
-* 1 x Yoke_Gear_150.stl
-* 2 x Yoke_Pipe_EndRing.stl
-* 1 x Yoke_Pipe_Ring.stl (distance ring between ball bearing and EndRing)
-* 2 x Pitch_Microswitch_Holder.stl
-
+* 2 x Sensor_Height_Block_Pitch.stl
+* 1 x Yoke_Pipe_EndRing.stl
+* 1 x Yoke_Pipe_EndRing_Sensor.stl
+* 3 x Yoke_Pipe_Ring.stl
+* 1 x Yoke_Pipe_Ring_Long.stl
 
