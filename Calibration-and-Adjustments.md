@@ -1,3 +1,4 @@
+* on Version 1.3 these settings are adjusted by Windows App see [here](https://github.com/gagagu/Arduino_FFB_Yoke_App)
 * only for Version 1.2 (not v1.1)
 # Power
 **Im using a separate AC power switch to enable the AC power when motor movement is needed. This will make sure that the System will do unwanted movement while making some adjustments!**
