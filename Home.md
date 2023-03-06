@@ -16,7 +16,7 @@ I'm using "XPForce" for Microsoft Flight Simulator 2020 for testing my FFB Yoke.
 
 
 The Image is shown Version 1.3
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V1.3.jpeg)
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V1.3.jpg)
 
 The Image is shown Version 1.2
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V1.2.jpeg)
