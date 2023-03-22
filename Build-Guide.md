@@ -172,6 +172,13 @@ Assemble the LCD Display, with LCD_Cover and LCD_Cover_Distance to the front pla
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5188.JPG" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5189.JPG" width=30% height=30%>
 
+***
+
+finished
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5190.JPG" width=50% height=50%>
+
+# Cables
 
 # Yoke
 
