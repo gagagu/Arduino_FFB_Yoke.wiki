@@ -31,3 +31,10 @@ Support: as needed, mostly no
 * 3 x Yoke_Pipe_Ring.stl
 * 1 x Yoke_Pipe_Ring_Long.stl
 
+** for Housing
+* 1 x LCD_Cover.stl
+* 4 x LCD_Cover_Distance.stl
+* 4 x Mainboard_Distance.stl
+* 4 x Motordriver_Distance.stl
+* 1 x Ventilator_Cover.stl
+
