@@ -86,7 +86,23 @@ Adjust the End position lineup. The Endstop and the IR Sensor should lined up (s
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5078.JPG" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5079.JPG" width=30% height=30%>
 
+***
 
+Put the following parts to the Yoke Pipe in this sequence:
+1. Yoke_Pipe_EndRing
+2. Yoke_Pipe_Ring
+3. Ball bearing
+4. Yoke_Pipe_Ring_Long
+5. Yoke_Pipe_Encoder
+6. Yoke_Gear_150
+7. Yoke_Pipe_Ring
+8. Ball bearing
+9. Yoke_Pipe_Ring
+10. Yoke_Pipe_EndRing_Sensor
+
+Use hose clamps to mount the Yoke_Pipe_EndRing,Yoke_Pipe_EndRing_Sensor, Yoke_Pipe_Encoder and Yoke_Gear_150
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5092.JPG" width=30% height=30%>
 
 # Yoke
 
