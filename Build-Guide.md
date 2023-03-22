@@ -78,6 +78,16 @@ Assemble the Linear Guides to the Bottom Plate.
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5075.JPG" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5076.JPG" width=30% height=30%>
 
+***
+
+Adjust the End position lineup. The Endstop and the IR Sensor should lined up (see image)
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5077.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5078.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5079.JPG" width=30% height=30%>
+
+
+
 # Yoke
 
 # Program Arduino
