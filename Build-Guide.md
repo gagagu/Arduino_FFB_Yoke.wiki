@@ -130,6 +130,16 @@ Add two Motordriver_Distance to every Motordriver board with M3 Screws. Assemble
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5166.JPG" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5167.JPG" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5168.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5170.JPG" width=30% height=30%>
+
+***
+
+Assemble the Power Module to the Sideplate right with two M3 Screws.
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5171.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5172.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5173.JPG" width=30% height=30%>
+
 
 # Yoke
 
