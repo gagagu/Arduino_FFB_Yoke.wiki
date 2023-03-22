@@ -121,7 +121,18 @@ Add the Apluminium profiles to the base plate, add the front plate, assemble the
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5136.JPG" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5137.JPG" width=30% height=30%>
 
+***
+
+Add two Motordriver_Distance to every Motordriver board with M3 Screws. Assemble both boards to the Sideplate (left, seen from front).
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5164.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5165.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5166.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5167.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5168.JPG" width=30% height=30%>
+
 # Yoke
+
 
 # Program Arduino
 
