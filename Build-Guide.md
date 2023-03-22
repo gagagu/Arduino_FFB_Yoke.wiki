@@ -107,6 +107,11 @@ Use hose clamps to mount the Yoke_Pipe_EndRing,Yoke_Pipe_EndRing_Sensor, Yoke_Pi
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5107.JPG" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5108.JPG" width=30% height=30%>
 
+***
+
+Assemble the both Bearingblock_Back_Top and Bearingblock_Front_Top with two M6 Screws to the Bearingblocks front and back.
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5112.JPG" width=30% height=30%>
 
 # Yoke
 
