@@ -81,7 +81,7 @@ If the PWM_Min value is raised too high so that the axis will move than it could
 
 # How to start
 1. set all values to the folowing
-* Force_Max = 65535
+* Force_Max = 10000
 * PWM_MAX = 100
 * PWM_MIN=0
 
