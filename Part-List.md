@@ -1,4 +1,4 @@
-Not complete atm.
+See complete list [here](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/wiki/Part_List.pdf_v1.3.pdf)
 
 * 1 x Arduino Micro
 * 2 x BTS7960 43A Motor Driver Module [Amazon](https://www.amazon.de/gp/product/B09FLB44TV)
@@ -12,4 +12,4 @@ Not complete atm.
 * 1 x Plastic Pipe 25mm diameters (used from electronic installation tubes)
 * 2 x Aeronaut Shaft Adapter Article No.:712455 [Amazon](https://www.amazon.de/gp/product/B013GE06JG)
 
-Several Screws, Nuts, buttons listed later
+
