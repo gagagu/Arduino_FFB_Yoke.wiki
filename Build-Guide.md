@@ -63,6 +63,16 @@ Assemble the Bearingblock_Back_Bottom to the LinearGuide_Plate with three M6 Scr
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5072.JPG" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5073.JPG" width=30% height=30%>
 
+***
+
+Add the IR_Sensor_Pitch_Encoder, Motor_775_Gear, LinearGuide_EndStop (4 times) and IR_Sensor_Pitch_Encoder to the Bottom Plate.
+(no separate image available)
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5074.JPG" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5076.JPG" width=30% height=30%>
+
+
+
 # Yoke
 
 # Program Arduino
