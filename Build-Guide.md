@@ -113,6 +113,12 @@ Assemble the both Bearingblock_Back_Top and Bearingblock_Front_Top with two M6 S
 
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5112.JPG" width=30% height=30%>
 
+***
+
+Add the Apluminium profiles to the base plate, add the front plate, assemble the Yoke and fix it with an M3 Screw and Nut.
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5135.JPG" width=30% height=30%>
+
 # Yoke
 
 # Program Arduino
