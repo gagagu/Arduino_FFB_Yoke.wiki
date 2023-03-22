@@ -12,4 +12,5 @@ See complete list [here](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/wi
 * 1 x Plastic Pipe 25mm diameters (used from electronic installation tubes)
 * 2 x Aeronaut Shaft Adapter Article No.:712455 [Amazon](https://www.amazon.de/gp/product/B013GE06JG)
 
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/wiki/Part_List.pdf_v1.3.pdf)
 
