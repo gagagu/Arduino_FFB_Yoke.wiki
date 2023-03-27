@@ -1,6 +1,6 @@
 The STL Files are located on Thingiverse: [here](https://www.thingiverse.com/thing:5894395)
 
-I have printed all Parts with PLA on an Prusa i3 MK3 printer with following quantity and settings:
+I have printed all Parts with PLA (gears can also prunted in ABS) on an Prusa i3 MK3 printer with following quantity and settings:
 
 Rafts: No
 Support: as needed, mostly no
@@ -13,11 +13,11 @@ Support: as needed, mostly no
 * 1 x Bearingblock_Back_Top.stl
 * 1 x Bearingblock_Front_Bottom.stl
 * 1 x Bearingblock_Front_Top.stl
-* 1 x IR_Sensor_Pitch_Encoder.stl
+* 1 x IR_Sensor_Pitch_Encoder.stl (needs to be printed in black color)
 * 2 x Motor_775_Gear.stl
 * 1 x Pitch_Gear.stl
 * 1 x Yoke_Gear_150.stl
-* 1 x Yoke_Pipe_Encoder.stl
+* 1 x Yoke_Pipe_Encoder.stl (needs to be printed in black color)
 
 **Resolution: 0.2**
 **Infill: 60%**
