@@ -30,6 +30,9 @@ Support: as needed, mostly no
 * 1 x Yoke_Pipe_EndRing_Sensor.stl
 * 3 x Yoke_Pipe_Ring.stl
 * 1 x Yoke_Pipe_Ring_Long.stl
+* 1 x IR_Sensor_Holder_Pitch_Center
+* 1 x IR_Sensor_Holder_Roll_Center
+* 1 x IR_Sensor_Holder_Pitch_Center
 
 **for Housing**
 * 1 x LCD_Cover.stl
