@@ -204,6 +204,7 @@ finished
 
 # Yoke
 
+[See here](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Yoke-Model)
 
 # Program Arduino
 
