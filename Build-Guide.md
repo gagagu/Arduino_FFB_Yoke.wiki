@@ -51,6 +51,12 @@ Assemble the Bearingblock_Front_Bottom to the LinearGuide_Plate with three M6 Sc
 
 ***
 
+Assemble the IR_Sensor_Pin_Pitch_Center to the LinearGuide_Plate.
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/Center_Sensor_Pitch3.jpg" width=30% height=30%>
+
+***
+
 Assemble the two Roll IR End Sensors with 1-2 mm distance to the Bearingblock_Back_Bottom with four M3 Screws with Washer and Nuts.
 
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5070.JPG" width=30% height=30%>
