@@ -126,7 +126,7 @@ Assemble the Bearingblock_Front_Top with two M6 Screws to the Bearingblocks fron
 
 ***
 
-Assemble the Bearingblock_Back_Top with the IR_Sensor_Holder_Roll_Center with two M6 Screws to the Bearingblocks back
+Assemble the Bearingblock_Back_Top with the IR_Sensor_Holder_Roll_Center (and a IR Sensor assembled) with two M6 Screws to the Bearingblocks back
 
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/Center_Sensor_Roll1.png" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/Center_Sensor_Roll2.jpg" width=30% height=30%>
@@ -176,7 +176,9 @@ Assemble the four Mainboard_Distance parts to the mainboard and assemble it to t
 
 ***
 
-Assemble the IR_Sensor_Holder_Pitch_Center with an IR Sensor to the left plate.
+Assemble the IR_Sensor_Holder_Pitch_Center with an IR Sensor assembled to the left plate.
+
+**The Linear_Plate must be in center and the pin of IR_Sensor_Pin_Pitch_Center must be lineup with the center of the IR Sensor!**
 
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/Center_Sensor_Pitch1.jpg" width=30% height=30%>
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/Center_Sensor_Pitch4.jpg" width=30% height=30%>
