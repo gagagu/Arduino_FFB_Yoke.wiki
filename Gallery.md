@@ -7,3 +7,6 @@ Here are some Photos and Videos from development (old version).
 [First Gear Test](https://youtu.be/66cQPcgmK2k)
 
 [Pitch Gear Test](https://youtu.be/WZ0ip2kSUF0)
+
+
+[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
