@@ -176,6 +176,13 @@ Assemble the four Mainboard_Distance parts to the mainboard and assemble it to t
 
 ***
 
+Assemble the IR_Sensor_Holder_Pitch_Center with an IR Sensor to the left plate.
+
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/Center_Sensor_Pitch1.jpg" width=30% height=30%>
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/Center_Sensor_Pitch4.jpg" width=30% height=30%>
+
+*** 
+
 Assemble the LCD Display, with LCD_Cover and LCD_Cover_Distance to the front plate. 
 
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5184.JPG" width=30% height=30%>
