@@ -10,13 +10,16 @@ The system ist design to count the row and roll axis movement from one side to t
 On startup (plug in) the counters are zero but when the yoke axis are not in the middle than it counts from the position the axis are on startup. That could result in strange behavior. To prevent this you have to tell the Yoke on **every startup** where the middle position is. 
 To start the calibration routine just press the calibration button (or Menu-Enter Button). 
 
-** Version 1.3.5 **
+**Version 1.3.5**
+
 The LCD Display will shown a message to move all axes from one end to the other to detect the middle position by ir sensors. When the middel is found the LCD Display will shown a new message.
 
-** Version 1.3.0 **
+**Version 1.3.0**
+
 The LCD Display  will shown a message to bring all axes to the middle position and push the same button again.
 
-** Version 1.3.0 and 1.3.5 **
+**Version 1.3.0 and 1.3.5**
+
 At next we will measure the maximum count value in every direction. With this we will tell the windows system which is the end of the axis. This will result in better Joystick behavior later. 
 Move every axis to its end position, the system will measure the value and write is to the lcd display. After measure all directions the system will end the calibration routine automatically.
 
