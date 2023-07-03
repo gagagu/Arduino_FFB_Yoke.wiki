@@ -202,6 +202,11 @@ Assemble the LCD Display, with LCD_Cover and LCD_Cover_Distance to the front pla
 
 <img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/IMG_5190.JPG" width=50% height=50%>
 
+# Electronic
+## The Image is shown Version 1.3.5
+This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA/Overview_V1.3.5.pdf)
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V1.3.5.jpg)
+
 # Cables
 
 
