@@ -216,6 +216,26 @@ I used following cable management clips to keep the cables on order: [here](http
 1. Download and Install Arduino Studio from Ardiono Homepage [here](https://www.arduino.cc/en/software)
 2. After install start Arduino Studio one time to finish the install because Arduino Studio will download and update some libraries on first start.
 3. Exit Arduino Studio
+4. Normaly when you're using the Arduinio Joystick Library (included in my project) your Arduino will identify as "Arduino Micro" (or Leonardo) on USB Port and the same name will use on X-Plane or MSFS. Especially if you're using more than one Arduinos than it can caused in confusion. But there is a way to rename this device so you can keep them apart.
+
+You have to open the boarts.txt file with Administration rights (i always use Notepad++ for this).
+You can find this file on:
+C:\Program Files (x86)\Arduino\hardware\arduino\avr\boards.txt
+C:\Users\<your username>\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.5\boards.txt
+
+There are two files of this on my system and i don't know which one is used so i have changed both files.
+**find**:
+micro.build.vid=0x2341
+micro.build.pid=0x8037
+micro.build.usb_product="Arduino Micro"
+
+**and change it to (use at your own risk), you can comment out the old value by using a Rhombus symbol**
+micro.build.vid=0x9998
+micro.build.pid=0x9998
+micro.build.usb_product="Arduino FFB Yoke"
+
+If you use an additional Arduino for e.g. a second Yoke or Rudder peadals (or whatever) change the name and use a different id!
+I've used "0x9997" for Throttle and "0x9996" for an other yoke without FFB.
 
 
 # Tests
