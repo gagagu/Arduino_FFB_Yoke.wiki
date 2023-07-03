@@ -208,6 +208,7 @@ This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/ma
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V1.3.5.jpg)
 
 # Cables
+<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Build/Center_Sensor_Pitch2.jpg" width=30% height=30%>
 I used following cable management clips to keep the cables on order: [here](https://www.thingiverse.com/thing:5875574)
 
 # Program Arduino
