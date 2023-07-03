@@ -213,6 +213,10 @@ This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/ma
 I used following cable management clips to keep the cables on order: [here](https://www.thingiverse.com/thing:5875574)
 
 # Program Arduino
+1. Download and Install Arduino Studio from Ardiono Homepage [here](https://www.arduino.cc/en/software)
+2. After install start Arduino Studio one time to finish the install because Arduino Studio will download and update some libraries on first start.
+3. Exit Arduino Studio
+
 
 # Tests
 
