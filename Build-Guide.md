@@ -238,9 +238,12 @@ micro.build.usb_product="Arduino FFB Yoke"
 If you use an additional Arduino for e.g. a second Yoke or Rudder peadals (or whatever) change the name and use a different id!
 I've used "0x9997" for Throttle and "0x9996" for an other yoke without FFB.
 
-5. Start Arduino Studio again.
-6. Load the file "Arduino_FFB_Yoke.ino"
-
+5. Connect the Arduino to your PC with USB cable
+6. Start Arduino Studio again.
+7. Load the file "Arduino_FFB_Yoke.ino"
+8. Select the correct port and board on Menu->Tools->Board and Menu->Tools->Port
+9. Run Verify on Menu->Sketch->verify/compile
+10. Run Upload on Menu->Skech->Upload
 
 
 # Tests
