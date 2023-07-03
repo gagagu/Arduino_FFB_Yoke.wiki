@@ -239,7 +239,7 @@ If you use an additional Arduino for e.g. a second Yoke or Rudder peadals (or wh
 I've used "0x9997" for Throttle and "0x9996" for an other yoke without FFB.
 
 5. Start Arduino Studio again.
-6. Select Tools->Manage Libraries in Menu
+
 
 
 # Tests
