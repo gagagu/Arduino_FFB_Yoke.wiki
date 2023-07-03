@@ -227,12 +227,17 @@ There are two files of this on my system and i don't know which one is used so i
 
 **find**:
 micro.build.vid=0x2341
+
 micro.build.pid=0x8037
+
 micro.build.usb_product="Arduino Micro"
 
 **and change it to (use at your own risk), you can comment out the old value by using a Rhombus symbol**
+
 micro.build.vid=0x9998
+
 micro.build.pid=0x9998
+
 micro.build.usb_product="Arduino FFB Yoke"
 
 If you use an additional Arduino for e.g. a second Yoke or Rudder peadals (or whatever) change the name and use a different id!
