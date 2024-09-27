@@ -16,7 +16,7 @@ I'm using "XPForce" for Microsoft Flight Simulator 2020 for testing my FFB Yoke.
 
 ## New Hardware version available version 2.0
 JR4 has created a new hardware for this project (many thanks) and the new parts are available [here](https://www.thingiverse.com/thing:6464701)
-The hardware is nearly the same as shown in 1.3.5 but a little different. 
+The hardware is nearly the same as shown in 1.3.5 with small changes. 
 
 This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/blob/V2.0/Electronic/EasyEDA/Overview_V2.0.0.pdf)
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/V2.0/Images/Yoke/Yoke-Schematic_V2.0.0.jpg)
