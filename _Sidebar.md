@@ -2,7 +2,7 @@
 
 2.[v2.0](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Home_2.0)
 
-### 3.[Previous Versions](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Previous)
+### 3. [Previous Versions](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Previous)
 + [3D Print](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/3D-Print)
 + [Build-Guide](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Build-Guide)
 + [Cad-Files](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/CAD-Files)
