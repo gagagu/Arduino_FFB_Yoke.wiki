@@ -5,7 +5,7 @@ Welcome to my Force Feedback Yoke Project!
 The FFB Yoke consists of three parts.
 
 1) Electronic Parts
-2) 3d printed FFB Yoke on Thingiverse [here](https://www.thingiverse.com/thing:5894395), new version 2.0 [here](https://www.thingiverse.com/thing:6464701)
+2) 3d printed FFB Yoke on Thingiverse [here](https://www.thingiverse.com/thing:6464701)
 3) The Yoke model itself is used from an existing Thingiverse project [here](https://www.thingiverse.com/thing:4884092)
 
 
@@ -20,16 +20,3 @@ The hardware is nearly the same as shown in 1.3.5 with small changes.
 
 This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/EasyEDA/Overview_V2.0.0.pdf)
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V2.0.0.jpg)
-
-
-## The Image is shown Version 1.3.5
-This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA/Overview_V1.3.5.pdf)
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V1.3.5.jpg)
-
-## The Image is shown Version 1.3
-This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA/Overview_V1.3.pdf)
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V1.3.jpg)
-
-## The Image is shown Version 1.2
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V1.2.jpeg)
-
