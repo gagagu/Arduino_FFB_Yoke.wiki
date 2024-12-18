@@ -1,1 +1,1 @@
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0103.JPG)
+<a href="[default.asp](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0103.JPG)"><img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0103.JPG" width=30% height=30%></a>
