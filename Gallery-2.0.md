@@ -1,1 +1,0 @@
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0103.JPG)
