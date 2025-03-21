@@ -16,5 +16,5 @@ I'm using "XPForce" for Microsoft Flight Simulator 2020 for testing my FFB Yoke.
 
 
 ## Hardware 2.0 with PCB Board 1.3.5
-This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/EasyEDA/Overview_V2.0.0.pdf)
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_2.0_Handware_with_1.3.5_Board_.jpg)
+This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/Overview/Yoke-Schematic_2.0_Hardware_with_1.3.5_Board.pdf)
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/Overview/Yoke-Schematic_2.0_Hardware_with_1.3.5_Board.jpg)
