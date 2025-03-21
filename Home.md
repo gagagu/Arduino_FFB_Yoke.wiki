@@ -20,7 +20,7 @@ JR4 has created a new hardware for this project (many thanks) and the new parts 
 
 ## The Image is shown PDB Version 1.3.5 with Hardware 2.0
 This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA/Overview_V2.0.0.pdf)
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_V2.0.0.jpg)
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke/Yoke-Schematic_2.0_Handware_with_1.3.5_Board_.jpg)
 
 
 
