@@ -12,7 +12,8 @@ The FFB Yoke consists of three parts.
 I'm using "XPForce" for Microsoft Flight Simulator 2020 for testing my FFB Yoke. 
 
 ## Hardware 2.0 with PCB Board 2.0
-(soon)
+This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/Overview/Yoke-Schematic_2.0_Hardware_with_2.0.0_Board.pdf)
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/Overview/Yoke-Schematic_2.0_Hardware_with_2.0.0_Board.jpg)
 
 
 ## Hardware 2.0 with PCB Board 1.3.5
