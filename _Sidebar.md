@@ -1,16 +1,12 @@
 ### 1. [Home](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Home)
-
-### 2. [v2.0](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Home_2.0)
 + [Gallery](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Gallery-2.0)
-
-### 3. [Previous Versions](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Previous)
 + [3D Print](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/3D-Print)
++ [Part-List](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Part-List)
 + [Build-Guide](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Build-Guide)
-+ [Cad-Files](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/CAD-Files)
 + [Calibration-and-Adjustments](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Calibration-and-Adjustments)
 + [Electronics](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Electronics)
-+ [Gallery](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Gallery)
-+ [Housing](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Housing)
-+ [Part-List](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Part-List)
-+ [Setting-&-Debug](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Setting-&-Debug)
 + [Yoke-Model](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Yoke-Model)
++ [Setting-&-Debug](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Setting-&-Debug)
++ [Gallery](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Gallery)
+
+
