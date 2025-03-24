@@ -56,3 +56,5 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 1 | Toggle Switch On-Off-On | [Amazon DE](https://www.amazon.de/-/en/dp/B07TCH7NRR) ||
 | 1 | Push Button | [Amazon](https://www.amazon.com/gp/product/B079D3ZZ1L)||
 | 1 | Navigation Switch | [Amazon](https://www.amazon.com/gp/product/B00E6QM2F0) ||
+| x | Various Brass Inserts | [Amazon](https://www.amazon.de/dp/B09NYMQWPW) | no detailed list |
+| X | Various Screws |  Hardware Store | no detailed list |
