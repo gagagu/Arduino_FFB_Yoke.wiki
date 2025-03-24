@@ -6,11 +6,11 @@
 | 1  | Yoke Board    | [JLCPCB](https://jlcpcb.com/) |  [see here](https://github.com/gagagu/Arduino_FFB_Yoke/wiki)|
 | 1  | 74HC165       | [AliExpress](https://www.aliexpress.com/item/32840140062.html)||
 | 1  | 2N4401        | [AliExpress](https://www.aliexpress.com/item/1005005837745852.html)||
-| 1  | 1K            |               |             |
-| 4  | 10K           |               |             |
-| 1  | 47K           |               |             |
-| 1  | 2K            |               |             |
-| 1  | LED 3mm       |               |             |
+| 1  | 1K            |               |  used a Resitor Kit |
+| 4  | 10K           |               |  used a Resitor Kit |
+| 1  | 47K           |               |  used a Resitor Kit |
+| 1  | 2K            |               |  used a Resitor Kit |
+| 1  | LED 3mm       | [AliExpress](https://www.aliexpress.com/item/1005005708510866.html)||
 | 1  | Jumper        | [AliExpress](https://www.aliexpress.com/item/1005007805497764.html)|             |
 | 1  | Buzzer        | [AliExpress](https://www.aliexpress.com/item/1005007223962230.html)| Found one in my old electr. box. this one should be the right (unproofed)|
 | 1  | Arduino Pro Micro | [AliExpress](https://www.aliexpress.com/item/1005006645661865.html)||
