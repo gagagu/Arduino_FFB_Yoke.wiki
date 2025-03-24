@@ -33,4 +33,5 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 1 | Planetary Gear 1 to 19.2 with 5.0 | [AliExpress](https://www.aliexpress.com/item/1005004247593302.html) |  Roll |
 | 1 | Power Supply 24V 10A | [Amazon DE](https://www.amazon.de/dp/B09JKJGT4M) | DC 24V 10A 240W |
 | 1 | Connector C-14 IEC Socket, Fuse and Switch | [Amazon DE](https://www.amazon.de/dp/B01H5MK3OI) | 250V 6A |
-
+| 4 | IR Speed Measuring, IR Encoder | [Amazon DE](https://www.amazon.de/dp/B0817FM4BJ) | | 
+| 2 | Rotary Encoder 600p/r | [Amazon DE](https://www.amazon.de/dp/B015GYY7XU) ||
