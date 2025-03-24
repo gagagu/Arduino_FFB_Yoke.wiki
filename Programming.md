@@ -44,3 +44,7 @@ Connect the Arduino Micro/Pro to the Computer and choose the right Com Port.
 Upload the code to the Arduino.
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_09.png)
 
+## Multiple Devices
+If you want to use multiple devices than you can change the Joystick ID in the Joystick.h file.
+
+**`define JOYSTICK_DEFAULT_REPORT_ID 0x04`**
