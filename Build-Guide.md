@@ -15,3 +15,14 @@ I prefere to use blue boards so i had swiched to blue. You can use every color y
 
 Click "SAVE TO CARD" to add this board to the basket.
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/PCB_Order/Order_04.png)
+
+Upload the "Gerber_FFB_Arduino_Yoke_2.0_YokeBoard_PCB.zip" file for the YokeBoard to a new order and switch to blue color (if you like).
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/PCB_Order/Order_05.png)
+
+Enable "PCB Assembly"
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/PCB_Order/Order_06.png)
+
+Leave all settings as they are and click to "NEXT".
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/PCB_Order/Order_07.png)
+
+
