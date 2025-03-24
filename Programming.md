@@ -34,3 +34,8 @@ for Arduino Micro and
 for Arduino Pro Micro
 
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_06.png)
+
+Click to Verify to test if everything is all right.
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_07.png)
+
+
