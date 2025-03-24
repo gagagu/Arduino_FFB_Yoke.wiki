@@ -5,7 +5,7 @@
 | 1          | Main Board    | [JLCPCB](https://jlcpcb.com/)              |  [see here](https://github.com/gagagu/Arduino_FFB_Yoke/wiki)           |
 | 1          | Yoke Board    | [JLCPCB](https://jlcpcb.com/)              |  [see here](https://github.com/gagagu/Arduino_FFB_Yoke/wiki)           |
 | 1          | 74HC165       |               |             |
-| 1          | 2N4401        |               |             |
+| 1          | 2N4401        | [AliExpress](https://www.aliexpress.com/item/1005005837745852.html)||
 | 1          | 1K            |               |             |
 | 4          | 10K           |               |             |
 | 1          | 47K           |               |             |
