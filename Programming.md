@@ -33,4 +33,4 @@ for Arduino Micro and
 
 for Arduino Pro Micro
 
-![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_05.png)
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_06.png)
