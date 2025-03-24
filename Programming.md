@@ -24,10 +24,11 @@ Open this file with Arduino Studio IDE and choose the Arduino Mirco Board (doesn
 
 Change to the defines.h file and adjust for Arduino Pro Micro or Arduino Micro (without Pro).
 use
-//#define ARDUINO_PRO_MICRO 1
+
+**`//#define ARDUINO_PRO_MICRO 1`**
 
 for Arduino Micro and
 
-#define ARDUINO_PRO_MICRO 1
+**`#define ARDUINO_PRO_MICRO 1`**
 
 for Arduino Pro Micro
