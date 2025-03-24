@@ -41,6 +41,8 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 2 | Yoke Bearing | [Amazon](https://www.amazon.de/dp/B07V29341Y) | 6905-2RS, 42mm OD, 25mm ID, 9mm width |
 | 2 | Pitch Bearing | [ebay](https://www.ebay.co.uk/itm/266109732777) | 61805-2RS, 32mm OD, 37mm ID, 7mm width |
 
+| x | Various Brass Inserts | [Amazon](https://www.amazon.de/dp/B09NYMQWPW) | no detailed list |
+| X | Various Screws |  Hardware Store | |
 ## Yoke Model
 
 | Quantity   | Name          | Link          | Comment     |
