@@ -22,3 +22,9 @@ The Arduino_FFB_Yoke.ino is the main project file must be in a directory with th
 Open this file with Arduino Studio IDE and choose the Arduino Mirco Board (doesn't matter if you using micro pro or not)
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_05.png)
 
+Change to the defines.h file and adjust for Arduino Pro Micro or Arduino Micro (without Pro).
+use
+//#define ARDUINO_PRO_MICRO 1
+for Arduino Micro and
+#define ARDUINO_PRO_MICRO 1
+for Arduino Pro Micro
