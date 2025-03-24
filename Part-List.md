@@ -35,6 +35,12 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 1 | Connector C-14 IEC Socket, Fuse and Switch | [Amazon DE](https://www.amazon.de/dp/B01H5MK3OI) | 250V 6A |
 | 4 | IR Speed Measuring, IR Encoder | [Amazon DE](https://www.amazon.de/dp/B0817FM4BJ) | | 
 | 2 | Rotary Encoder 600p/r | [Amazon DE](https://www.amazon.de/dp/B015GYY7XU) ||
-| 5 | Push Buttons | [Amazon DE[(https://www.amazon.de/-/en/dp/B081TZFZVS) ||
-| 1 | Toggle Switch On-Off-On | [Amazon DE](https://www.amazon.de/-/en/dp/B07TCH7NRR) ||
+| 1 | Push Buttons | [Amazon DE[(https://www.amazon.de/-/en/dp/B081TZFZVS) ||
 
+## Yoke Model
+
+| Quantity   | Name          | Link          | Comment     |
+| ---------- | ------------- |---------------|-------------|
+| 1 | Toggle Switch On-Off-On | [Amazon DE](https://www.amazon.de/-/en/dp/B07TCH7NRR) ||
+| 1 | Push Button | [Amazon](https://www.amazon.com/gp/product/B079D3ZZ1L)||
+| 1 | Navigation Switch | [Amazon](https://www.amazon.com/gp/product/B00E6QM2F0) ||
