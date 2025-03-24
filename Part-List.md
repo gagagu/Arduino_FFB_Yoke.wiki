@@ -28,3 +28,6 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | Quantity   | Name          | Link          | Comment     |
 | ---------- | ------------- |---------------|-------------|
 | 2 | 775 DC Motor | [Amazon DE](https://www.amazon.de/dp/B075D85KVV) | 12V-36V 900Rpm|
+| 2 | BTS7960 | [Amazon DE](https://www.amazon.de/dp/B09FLB44TV) | BTS7960 43A |
+| 1 | Planetary Gear 1 to 3.7 with 5.0 | [AliExpress](https://www.aliexpress.com/item/1005004247593302.html) |  Pitch |
+| 1 | Planetary Gear 1 to 19.2 with 5.0 | [AliExpress](https://www.aliexpress.com/item/1005004247593302.html) |  Roll |
