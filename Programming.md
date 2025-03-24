@@ -50,4 +50,21 @@ If you want to use multiple devices than you can change the Joystick ID in the J
 **`define JOYSTICK_DEFAULT_REPORT_ID 0x04`**
 
 ## Different Name
-If you want to change the name of the device in the Gamecontroller list open de boards.txt file with an TExteditor (like Notepad++)
+If you want to change the name of the device in the Gamecontroller list open de boards.txt file with an Texteditor (like Notepad++)
+
+**C:\Users\<your username>\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.5\boards.txt**
+find:
+micro.build.vid=0x2341
+
+micro.build.pid=0x8037
+
+micro.build.usb_product="Arduino Micro"
+
+and change it to (use at your own risk), you can comment out the old value by using a Rhombus symbol
+
+micro.build.vid=0x9998
+
+micro.build.pid=0x9998
+
+micro.build.usb_product="Arduino FFB Yoke"
+
