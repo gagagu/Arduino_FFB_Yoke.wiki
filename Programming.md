@@ -40,3 +40,6 @@ Click to Verify to test if everything is all right.
 
 Connect the Arduino Micro/Pro to the Computer and choose the right Com Port.
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_08.png)
+
+Upload the code to the Arduino.
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_09.png)
