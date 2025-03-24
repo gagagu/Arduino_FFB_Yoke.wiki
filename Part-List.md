@@ -15,10 +15,10 @@
 | 1          | Buzzer        |               |             |
 | 1          | Arduino Pro Micro |                |        |
 | x          | Buchsenleiste     | ||
-| 2  | Stecker 6 polig |||
-| 2  | Stecker 5 polig |||
-| 10  | Stecker 4 polig |||
-| 4  | Stecker 3 polig |||
-| 2  | Stecker 2 polig |||
+| 2  | Stecker 6 polig | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
+| 2  | Stecker 5 polig | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
+| 10 | Stecker 4 polig | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
+| 4  | Stecker 3 polig | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
+| 2  | Stecker 2 polig | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
 
 
