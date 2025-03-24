@@ -43,7 +43,8 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 1 | Pitch Belt | [Amazon](https://www.amazon.de/dp/B075LDCZFF) | 850-5M-15 Timing Belt |
 | 1 | Roll Belt | [Amazon](https://www.amazon.de/dp/B073WX74PT) | 305-5M-15 Timing Belt |
 | 1 | Pitch Belt Clamp | [Ebay](https://www.ebay.co.uk/itm/403912354720?var=673795213478) | |
-| 2 | Pulleys | [Ebay](https://www.ebay.de/itm/165688564497) | HTD 5M, with:15mm, teeth: 30, Type BF, Hole: 8mm |
+| 2 | Encoder Belts | [Ebay](https://www.ebay.co.uk/itm/283194907394?var=586475426779) | 77T, 154mm, GT2, 6mm, 2mm pitch
+| 2 | Pulleys | [Ebay](https://www.ebay.de/itm/165688564497?var=465201647788) | HTD 5M, with:15mm, teeth: 30, Type BF, Hole: 8mm |
 | x | Various Brass Inserts | [Amazon](https://www.amazon.de/dp/B09NYMQWPW) | no detailed list |
 | X | Various Screws |  Hardware Store | no detailed list |
 
