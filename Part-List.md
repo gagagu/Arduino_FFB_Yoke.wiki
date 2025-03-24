@@ -31,4 +31,6 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 2 | BTS7960 | [Amazon DE](https://www.amazon.de/dp/B09FLB44TV) | BTS7960 43A |
 | 1 | Planetary Gear 1 to 3.7 with 5.0 | [AliExpress](https://www.aliexpress.com/item/1005004247593302.html) |  Pitch |
 | 1 | Planetary Gear 1 to 19.2 with 5.0 | [AliExpress](https://www.aliexpress.com/item/1005004247593302.html) |  Roll |
+| 1 | Power Supply 24V 10A | [Amazon DE](https://www.amazon.de/dp/B09JKJGT4M) | DC 24V 10A 240W |
+| 1 | Hifi Lab IEC Built-In Connector C-14 with Switch Audio IEC Socket Installation Coupling Socket Plug Including Fuse Cold Appliances | [Amazon DE](https://www.amazon.de/dp/B01H5MK3OI) ||
 
