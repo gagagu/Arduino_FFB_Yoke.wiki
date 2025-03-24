@@ -36,6 +36,8 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 4 | IR Speed Measuring, IR Encoder | [Amazon DE](https://www.amazon.de/dp/B0817FM4BJ) | | 
 | 2 | Rotary Encoder 600p/r | [Amazon DE](https://www.amazon.de/dp/B015GYY7XU) ||
 | 1 | Push Buttons | [Amazon DE](https://www.amazon.de/-/en/dp/B081TZFZVS) ||
+| 1 | Carbon Fiber Tube | [Amazon](https://www.amazon.co.uk/gp/product/B017XEAMUI) | I have used a metal pipe |
+| 2 | Linear Guide | [Amazon](https://www.amazon.de/-/en/dp/B0C4NGSYVP) |  MGN12C x 300mm |
 
 ## Yoke Model
 
