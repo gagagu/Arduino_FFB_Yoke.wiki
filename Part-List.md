@@ -16,8 +16,8 @@
 | 1          | Arduino Pro Micro |                |        |
 | x          | Buchsenleiste     | ||
 | 2  | Stecker 6 polig |||
-| 1  | Stecker 5 polig |||
-| 2  | Stecker 4 polig |||
+| 2  | Stecker 5 polig |||
+| 10  | Stecker 4 polig |||
 | 4  | Stecker 3 polig |||
 | 2  | Stecker 2 polig |||
 
