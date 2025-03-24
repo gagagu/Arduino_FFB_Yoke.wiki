@@ -1,3 +1,5 @@
+# OLD VERSION!!
+
 * on Version 1.3 these settings are adjusted by Windows App see [here](https://github.com/gagagu/Arduino_FFB_Yoke_App)
 
 # Power
