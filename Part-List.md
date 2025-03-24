@@ -50,6 +50,7 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | X | Various Screws |  Hardware Store | no detailed list |
 
 ## Yoke Model
+See [here](https://www.thingiverse.com/thing:4884092) for creators info
 
 | Quantity   | Name          | Link          | Comment     |
 | ---------- | ------------- |---------------|-------------|
