@@ -38,6 +38,8 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 1 | Push Buttons | [Amazon DE](https://www.amazon.de/-/en/dp/B081TZFZVS) ||
 | 1 | Carbon Fiber Tube | [Amazon](https://www.amazon.co.uk/gp/product/B017XEAMUI) | I have used a metal pipe |
 | 2 | Linear Guide | [Amazon](https://www.amazon.de/-/en/dp/B0C4NGSYVP) |  MGN12C x 300mm |
+| 2 | Yoke Bearing | [Amazon](https://www.amazon.de/dp/B07V29341Y) | 6905-2RS, 42mm OD, 25mm ID, 9mm width |
+
 
 ## Yoke Model
 
