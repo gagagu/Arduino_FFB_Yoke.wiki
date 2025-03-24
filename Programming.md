@@ -15,5 +15,10 @@ Search for "roxmux" and install the RoxMux Library by Nero Rox
 Download the latest release source code from this GitHub Repo foun din the Release section.
 Extract the Zip file.
 
-The Arduino_FFB_Yoke.ino is the main project file must be in a directory with the same name (without .ino). This is very important, otherwise the compiling will not work!
+The Arduino_FFB_Yoke.ino is the main project file must be in a directory with the same name (without .ino). This is very important, otherwise the compiling will not work! All other files in this directory and src directory are also needed.
+
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_04.png)
+
+Open this file with Arduino Studio IDE and choose the Arduino Mirco Board (doesn't matter if you using micro pro or not)
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_05.png)
+
