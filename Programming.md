@@ -48,3 +48,6 @@ Upload the code to the Arduino.
 If you want to use multiple devices than you can change the Joystick ID in the Joystick.h file.
 
 **`define JOYSTICK_DEFAULT_REPORT_ID 0x04`**
+
+## Different Name
+If you want to change the name of the device in the Gamecontroller list open de boards.txt file with an TExteditor (like Notepad++)
