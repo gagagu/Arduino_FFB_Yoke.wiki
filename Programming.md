@@ -9,4 +9,11 @@ Search for "encoder" and install the Encoder Library by Paul Stoffregen.
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_02.png)
 
 Search for "roxmux" and install the RoxMux Library by Nero Rox
-<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_03.png" width="100" height="100">
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_03.png)
+
+## Source Code
+Download the latest release source code from this GitHub Repo foun din the Release section.
+Extract the Zip file.
+
+The Arduino_FFB_Yoke.ino is the main project file must be in a directory with the same name (without .ino). This is very important, otherwise the compiling will not work!
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Programming/Programming_04.png)
