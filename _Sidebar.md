@@ -5,6 +5,7 @@
 + [3D Print](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/3D-Print)
 + [Yoke-Model](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Yoke-Model)
 + [Programming](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Programming)
++ [Initial-Start](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Initial-Start)
 + [Calibration-and-Adjustments](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Calibration-and-Adjustments)
 + [Setting-&-Debug](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Setting-&-Debug)
 + [Gallery](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Gallery)
