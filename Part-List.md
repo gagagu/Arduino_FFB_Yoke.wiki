@@ -14,3 +14,4 @@
 | 1          | Jumper        |               |             |
 | 1          | Buzzer        |               |             |
 | 1          | Arduino Pro Micro |                |        |
+| x          | Buchsenleiste     | ||
