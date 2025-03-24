@@ -22,7 +22,7 @@
 | 2  | Screw Terminal Block 2P | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
 
 ## FFB Yoke
-Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.com/thing:6464701). I have partly used different parts so here is my list.
+Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.com/thing:6464701). I have partly used different parts so here is my list. For this parts I have to designed the additionam remixed parts [here](https://www.thingiverse.com/thing:6786283)
 
 
 | Quantity   | Name          | Link          | Comment     |
@@ -31,3 +31,4 @@ Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.
 | 2 | BTS7960 | [Amazon DE](https://www.amazon.de/dp/B09FLB44TV) | BTS7960 43A |
 | 1 | Planetary Gear 1 to 3.7 with 5.0 | [AliExpress](https://www.aliexpress.com/item/1005004247593302.html) |  Pitch |
 | 1 | Planetary Gear 1 to 19.2 with 5.0 | [AliExpress](https://www.aliexpress.com/item/1005004247593302.html) |  Roll |
+
