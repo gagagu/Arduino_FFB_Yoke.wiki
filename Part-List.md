@@ -12,7 +12,7 @@
 | 1          | 2K            |               |             |
 | 1          | LED 3mm       |               |             |
 | 1          | Jumper        |               |             |
-| 1          | Buzzer        |               |             |
+| 1          | Buzzer        | [AliExpress](https://www.aliexpress.com/item/1005007223962230.html)| Found one in my old electr. box. this one should be the right (unproofed)|
 | 1          | Arduino Pro Micro | [AliExpress](https://www.aliexpress.com/item/1005006645661865.html)||
 | x          | Buchsenleiste     | ||
 | 2  | Screw Terminal Block 6P | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
