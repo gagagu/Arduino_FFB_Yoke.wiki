@@ -21,4 +21,10 @@
 | 4  | Screw Terminal Block 3P | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
 | 2  | Screw Terminal Block 2P | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
 
+## FFB Yoke
+Jwryan4  has an on Excel file with parts he used [here](https://www.thingiverse.com/thing:6464701). I have partly used different parts so here is my list.
 
+
+| Quantity   | Name          | Link          | Comment     |
+| ---------- | ------------- |---------------|-------------|
+| 2 | 775 DC Motor | [Amazon DE](https://www.amazon.de/dp/B075D85KVV) | 12V-36V 900Rpm|
