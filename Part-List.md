@@ -10,7 +10,7 @@
 | 4          | 10K           |               |             |
 | 1          | 47K           |               |             |
 | 1          | 2K            |               |             |
-| 1          | LED           |               |             |
+| 1          | LED 3mm       |               |             |
 | 1          | Jumper        |               |             |
 | 1          | Buzzer        |               |             |
 | 1          | Arduino Pro Micro | [AliExpress](https://www.aliexpress.com/item/1005006645661865.html)||
