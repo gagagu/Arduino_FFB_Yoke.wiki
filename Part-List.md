@@ -13,7 +13,7 @@
 | 1          | LED           |               |             |
 | 1          | Jumper        |               |             |
 | 1          | Buzzer        |               |             |
-| 1          | Arduino Pro Micro |                |        |
+| 1          | Arduino Pro Micro | [AliExpress](https://www.aliexpress.com/item/1005006645661865.html)||
 | x          | Buchsenleiste     | ||
 | 2  | Screw Terminal Block 6P | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
 | 2  | Screw Terminal Block 5P | [AliExpress](https://de.aliexpress.com/item/1005001677869988.html)||
