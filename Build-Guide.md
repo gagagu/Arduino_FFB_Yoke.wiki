@@ -1,9 +1,10 @@
 # PCB
 I have ordered my board on [JLCPCB](https://jlcpcb.com/) but you can order your PCB's from where you want.
-
 I have ordered the main board without assemby, only the yoke board is party assembled, only smd parts (resistors and ic's).
 
-## My Order Process
+Electronic Files [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA)
+
+### My Order Process
 Signin into the site and click to "order now". Add the gerber file Gerber_FFB_Arduino_Yoke_2.0_ProMicro_PCB.zip from this GitHub repository to it.
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/PCB_Order/Order_01.png)
 
