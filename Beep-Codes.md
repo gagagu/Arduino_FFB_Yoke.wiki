@@ -18,7 +18,7 @@ Will descripe which error occurs
 
 | Error| Beep Code | Description |
 |------|-----------|--------|
-| Movement Timeout | short, short ||
-| Calibration Timeout | short, long ||
-| Motor inverted | long, short ||
-| Encoder inverted | long, long ||
+| Movement Timeout | short, short | The motor should move, but it does not do so for a certain period of time. |
+| Calibration Timeout | short, long | The entire calibration takes too long and is aborted. Morot or sensor errors? |
+| Motor inverted | long, short | Axis moves to the wrong direction. Invert motor connections. |
+| Encoder inverted | long, long | Encoder counts to the wrong direction. Invert A nd B line of Encoder. |
