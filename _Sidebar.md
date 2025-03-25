@@ -7,5 +7,6 @@
 + [Programming](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Programming)
 + [Initial-Start](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Initial-Start)
 + [Calibration-and-Adjustments](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Calibration-and-Adjustments)
-+ [Setting-&-Debug](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Setting-&-Debug)
++ [Beep-Codes](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Setting-&-Debug)
++ [Setting-&-Debug](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Beep-Codes)
 + [Gallery](https://github.com/gagagu/Arduino_FFB_Yoke/wiki/Gallery)
