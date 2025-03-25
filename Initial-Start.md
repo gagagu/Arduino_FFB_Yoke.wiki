@@ -13,3 +13,8 @@ Upload it to the Arduino (see chapter Programming).
 Open the Serial Monitor.
 
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/InitialStart/Start_02.png)
+
+In the Serial Monitor all Sensor and Button states will be displayed. Check there if everything is working right.
+If finished comment out the SERIAL_DEBUG line and upload the code to the Arduino.
+
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/InitialStart/Start_03.png)
