@@ -22,6 +22,6 @@ If finished comment out the SERIAL_DEBUG line and upload the code to the Arduino
 ### Be careful with the next test. I am not responsible for any damage to man and machine. Be careful when handling electronics and mechanics.
 
 The Yoke is now ready for the first test with Motor Power. Be careful, the Axis can now suddenly move.
-Turn on the Motor Power and press the calibration button. After a small delay the axis should move.
+Turn on the Motor Power and press the calibration button. After a small delay the axis should move, first the Roll axis and than the Pitch axis.
 Do you get beep codes or (if jumper not set) light codes? Than see chapter Beep-Codes.
 
