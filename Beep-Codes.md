@@ -19,4 +19,6 @@ Will descripe which error occurs
 | Error| Beep Code | Description |
 |------|-----------|--------|
 | Movement Timeout | short, short ||
-| Calibration Timeout | short long ||
+| Calibration Timeout | short, long ||
+| Motor inverted | long, short ||
+| Encoder inverted | long, long ||
