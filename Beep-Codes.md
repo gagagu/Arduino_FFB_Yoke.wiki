@@ -5,7 +5,7 @@ An error on calibration will indicate by a an SOS beep code (short, short, short
 following by a two part beep code sequence.
 
 ### Part 1
-Will indocate on which axis the error occurs
+Will indicate on which axis the error occurs
 
 | Axis | Beep Code |
 |------|-----------|
