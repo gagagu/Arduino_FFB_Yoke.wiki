@@ -7,3 +7,4 @@ This part is later taken over by the Yoke Windows app.
 
 Open the Project with Arduino IDE and uncomment the Serial Debug line in the defines.h
 
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/InitialStart/Start_01.png)
