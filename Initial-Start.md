@@ -10,3 +10,6 @@ Open the Project with Arduino IDE and uncomment the Serial Debug line in the def
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/InitialStart/Start_01.png)
 
 Upload it to the Arduino (see chapter Programming).
+Open the Serial Monitor.
+
+![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/InitialStart/Start_02.png)
