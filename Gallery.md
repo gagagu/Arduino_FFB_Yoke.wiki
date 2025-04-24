@@ -34,3 +34,7 @@
 
 ## New Motor Cooler
 [<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0877.JPG" width=30% height=30%>](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0877.JPG)
+
+[<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0876.JPG" width=30% height=30%>](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0876.JPG)
+
+[<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0875.JPG" width=30% height=30%>](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0875.JPG)
