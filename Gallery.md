@@ -32,5 +32,5 @@
 
 [<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/PXL_20241217_183917724_Large.jpg" width=30% height=30%>](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/PXL_20241217_183917724_Large.jpg)
 
-# New Motor Cooler
-[<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0877.jpg" width=30% height=30%>](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0877.jpg)
+## New Motor Cooler
+[<img src="https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0877.JPG" width=30% height=30%>](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Images/Yoke_2.0/IMG_0877.JPG)
